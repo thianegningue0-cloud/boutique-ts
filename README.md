@@ -16,3 +16,7 @@ npm install
 npm run dev- Recherche par nom 
 - Tri par prix croissant et decroissant 
 - Filtre produits en stock 
+
+## Structure du projet
+- src/catalogue.ts : les produits
+- src/panier.ts : la logique du panier
