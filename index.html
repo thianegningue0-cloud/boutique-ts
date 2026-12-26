@@ -1,32 +1,63 @@
 <!doctype html>
 <html lang="fr">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Mini Boutique TS</title>
-  <script type="module" crossorigin src="/boutique-ts/assets/index-DOSv4_Dc.js"></script>
-  <link rel="stylesheet" crossorigin href="/boutique-ts/assets/index-DM7hGc5m.css">
-</head>
-<body>
-  <header>
-    <h1>Mini Boutique</h1>
-    <input id="search" type="text" placeholder="Rechercher un produit..." />
-    <select id="category">
-      <option value="">Toutes catégories</option>
-      <option value="tech">Tech</option>
-      <option value="maison">Maison</option>
-      <option value="mode">Mode</option>
-    </select>
-    <div id="cart-count">Panier: 0 - 0FCFA</div>
-  </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini-boutique</title>
+    <script type="module" crossorigin src="/boutique-ts/assets/index-DIEq59dU.js"></script>
+    <link rel="stylesheet" crossorigin href="/boutique-ts/assets/index-B2mFe7eL.css">
+  </head>
+  <body>
+    <header class="entete">
+      <h1>Mini-boutique</h1>
+      <p>Panier : <span id="compteur">0</span> article(s)</p>
+    </header>
 
-  <main>
-    <section id="catalogue"></section>
-    <aside id="panier">
-      <h2>Panier</h2>
-      <div id="panier-items"></div>
-      <p id="panier-total">Total: 0FCFA</p>
-    </aside>
-  </main>
-</body>
+    <main class="page">
+      <section>
+        <div class="filtres">
+          <input id="recherche" type="search" placeholder="Rechercher un produit" />
+          <select id="filtre-categorie">
+            <option value="toutes">Toutes les catégories</option>
+            <option value="vetements">Vêtements</option>
+            <option value="chaussures">Chaussures</option>
+            <option value="accessoires">Accessoires</option>
+            <option value="maison">Maison</option>
+          </select>
+          <label>
+            Trier par
+            <select id="tri">
+              <option value="aucun">Ordre du catalogue</option>
+              <option value="prix-croissant">Prix croissant</option>
+              <option value="prix-decroissant">Prix décroissant</option>
+              <option value="nom">Nom (A à Z)</option>
+            </select>
+          </label>
+        </div>
+        <div id="catalogue" class="grille"></div>
+      </section>
+
+      <aside class="panier">
+        <h2>Mon panier</h2>
+        <p id="panier-vide">Votre panier est vide.</p>
+        <ul id="lignes-panier"></ul>
+        <button id="vider-panier" type="button">Vider le panier</button>
+
+        <form id="formulaire-promo">
+          <label>
+            Code promo
+            <input id="code-promo" type="text" />
+          </label>
+          <button type="submit">Appliquer</button>
+        </form>
+        <p id="message-promo"></p>
+
+        <p>Sous-total : <strong id="sous-total">0 F CFA</strong></p>
+        <p>Remise : <strong id="remise">0 F CFA</strong></p>
+        <p>Livraison : <strong id="livraison">Offerte</strong></p>
+        <p class="total">Total : <strong id="total">0 F CFA</strong></p>
+      </aside>
+    </main>
+
+  </body>
 </html>
