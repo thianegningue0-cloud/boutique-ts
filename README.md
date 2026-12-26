@@ -20,3 +20,7 @@ npm run dev- Recherche par nom
 ## Structure du projet
 - src/catalogue.ts : les produits
 - src/panier.ts : la logique du panier
+
+## Scripts disponibles
+- npm run dev : serveur de developpement
+- npm run build : version de production
